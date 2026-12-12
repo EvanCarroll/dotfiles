@@ -25,5 +25,9 @@ if (( $+commands[starship] )); then
 	eval "$(starship init zsh)"
 fi
 
+export WASMTIME_HOME="$HOME/.wasmtime"
+
+export PATH="$WASMTIME_HOME/bin:$PATH"
+
 # Claude Code temp files under ~/code/chattyness (see the file).
 source "$HOME/.config/zsh/claude-tmpdir.zsh"
