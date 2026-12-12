@@ -24,3 +24,6 @@ source "$HOME/.config/zsh/aliases.zsh"
 if (( $+commands[starship] )); then
 	eval "$(starship init zsh)"
 fi
+
+# Claude Code temp files under ~/code/chattyness (see the file).
+source "$HOME/.config/zsh/claude-tmpdir.zsh"
